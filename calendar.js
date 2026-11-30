@@ -1,3 +1,9 @@
+let clear26 = localStorage.getItem("clear26");
+if (!clear26) {
+    localStorage.clear();
+    localStorage.setItem("clear26", "true");
+    location.reload();
+};
 let doors = {};
 let positions = [10, 1, 4, 5, 18, 2, 3, 22, 6, 25, 7, 19, 9, 11, 15, 13, 14, 16, 23, 20, 21, 24, 8, 12];
 const videos = [
